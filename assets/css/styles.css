@@ -354,23 +354,27 @@ a {
   padding: 1rem;
   margin: 2rem;
   display: flex;
-  justify-content: space-between;
+  width: 100%;
 
 }
 
-.item{
-  background-color: red;
-  color: white;
-  margin: 1rem;
-}
-
-.container-content-2{
-  background-color: rgb(86, 132, 213);
+.items1{
   padding: 1rem;
-  margin: 2rem;
-  display: flex;
-  justify-content: space-between;
+  padding-top: 5rem;
+}
 
+.items1 button{
+  width: 100%;
+  padding: 1rem;
+  background-color: rgb(89, 80, 80);
+  color: white;
+  border: none;
+  cursor: pointer;
+  margin-top: 1rem;
+}
+
+.items2 img{
+  width: 100%;
 }
 
 .item{
@@ -378,6 +382,8 @@ a {
   color: white;
   margin: 1rem;
 }
+
+
 
 
 
