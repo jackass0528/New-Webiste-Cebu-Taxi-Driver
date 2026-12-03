@@ -339,39 +339,56 @@ a {
 .main-content {
   margin-top: 5rem;
   padding: 1rem;
+  
+}
+
+.section-content{
+  display: flex;
+  gap: rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.container-content-1{
+  background-color: green;
+  padding: 1rem;
+  margin: 2rem;
+  display: flex;
+  justify-content: space-between;
 
 }
 
-.section-content {
-  max-width: 800p;
+.item{
+  background-color: red;
+  color: white;
+  margin: 1rem;
+}
+
+.container-content-2{
+  background-color: rgb(86, 132, 213);
+  padding: 1rem;
+  margin: 2rem;
+  display: flex;
+  justify-content: space-between;
 
 }
 
-.section-content h1 {
-  font-size: 2rem;
-  margin-bottom: 1rem;
+.item{
+  background-color: red;
+  color: white;
+  margin: 1rem;
 }
 
-.section-content p {
-  font-size: 1rem;
-  line-height: 1.5;
-  color: var(--black-color-lighten);
-}
 
-.section-content a {
-  color: var(--black-color);
-  font-weight: var(--font-semi-bold);
-  transition: color .3s;
-  background-image: url(image/taxi-cclex.jpg);
-  size: cover;
-  background-repeat: no-repeat;
-  background-position: center;
-}
 
-.section-content a:hover {
-  color: var(--black-color-light);
 
-}
+
+
+
+
+
+
+
 
 
  
