@@ -335,6 +335,15 @@ a {
   }
 }
 
+/*=============== Footer ===============*/
+.footer {
+  background-color: var(--black-color);
+  color: var(--white-color);
+  padding: 2rem 1rem;
+  text-align: center;
+  font-size: .875rem;
+}
+
 
 
 

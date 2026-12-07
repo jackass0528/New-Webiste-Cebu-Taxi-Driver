@@ -1,4 +1,4 @@
-/*=============== Main-Content ===============*/
+/*=============== Main-Content section 1 ===============*/
 
 .main-content {
   margin-top: 3rem;
@@ -22,7 +22,7 @@
   background-size: cover;
   display: flex;
   width: 100%;
-  height: 600px;
+  height: 800px;
 
 
 }
@@ -45,4 +45,14 @@ padding: 3rem;
   cursor: pointer;
   margin-top: 1rem;
 
+}
+/*=============== Section-Content 2 ===============*/
+.section-content-book-2{
+  margin-top: 3rem;
+}
+
+
+/*=============== Section-Content 3 ===============*/
+.section-content-book-3{
+  margin-top: 3rem;
 }
