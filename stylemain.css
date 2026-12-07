@@ -1,0 +1,48 @@
+/*=============== Main-Content ===============*/
+
+.main-content {
+  margin-top: 5rem;
+  padding: 1rem;
+  
+}
+
+.section-content{
+  display: flex;
+  gap: rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.container-content-1{
+  background-color: rgba(12, 12, 12, 0.262);
+  background-image: url("/images/Taxi-cclex.jpeg");
+  background-blend-mode: multiply;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  display: flex;
+  width: 100%;
+  height: 600px;
+
+
+}
+
+.items1{
+display: flex;
+flex-direction: column;
+padding: 3rem;
+  width: 400px;
+  
+}
+
+
+.items1 button {
+  width: 100%;
+  padding: 1rem;
+  background-color: rgba(12, 12, 12, 0.262);
+  color: white;
+  border: none;
+  cursor: pointer;
+  margin-top: 1rem;
+
+}
