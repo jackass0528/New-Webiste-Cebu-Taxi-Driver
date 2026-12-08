@@ -31,12 +31,13 @@
 }
 
 .items1-foot-sample{
-  background-color: rgba(208, 12, 12, 0.663);
+  background-color: rgba(0, 0, 0, 0.325);
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
   gap: 1rem;
   margin-top: 50px;
   width: 100%;
+  color: white;
   
 }
 
@@ -50,14 +51,14 @@ padding: 3rem;
 
 
 .foot{
-  background-color: rgba(14, 197, 87, 0.262);
+  background-color: rgba(34, 37, 35, 0.334);
  
 }
 
 .items1 button {
   width: 100%;
   padding: 1rem;
-  background-color: rgba(210, 27, 27, 0.262);
+  background-color: rgba(49, 46, 46, 0.262);
   color: white;
   border: none;
   cursor: pointer;
