@@ -11,7 +11,7 @@
 
 .section-content{
   display: flex;
-  gap: rem;
+  gap: 1rem;
   flex-wrap: wrap;
   justify-content: center;
 }
@@ -30,19 +30,34 @@
 
 }
 
+.items1-foot-sample{
+  background-color: rgba(208, 12, 12, 0.663);
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  margin-top: 50px;
+  width: 100%;
+  
+}
+
+
 .items1{
 display: flex;
 flex-direction: column;
 padding: 3rem;
  
-  
 }
 
+
+.foot{
+  background-color: rgba(12, 12, 12, 0.262);
+ 
+}
 
 .items1 button {
   width: 100%;
   padding: 1rem;
-  background-color: rgba(12, 12, 12, 0.262);
+  background-color: rgba(210, 27, 27, 0.262);
   color: white;
   border: none;
   cursor: pointer;
@@ -50,19 +65,9 @@ padding: 3rem;
 
 }
 
-.foot{
-  background-color: rgba(12, 12, 12, 0.262);
-  padding: 1rem;
- 
-}
 
 
-.items1-foot-sample{
-  background-color: rgba(208, 12, 12, 0.663);
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
 
-}
 /*=============== Section-Content 2 ===============*/
 .section-content-book-2{
   background-color: rgba(12, 12, 12, 0.262);
