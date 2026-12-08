@@ -1,10 +1,13 @@
-/*=============== Main-Content section 1 ===============*/
+/*=============== Main ===============*/
 
 .main-content {
   margin-top: 3rem;
   padding: 1rem;
   
 }
+
+
+/*=============== Main-Content section 1 ===============*/
 
 .section-content{
   display: flex;
@@ -48,11 +51,34 @@ padding: 3rem;
 }
 /*=============== Section-Content 2 ===============*/
 .section-content-book-2{
+  background-color: rgba(12, 12, 12, 0.262);
   margin-top: 3rem;
+  display: flex;
+  flex-direction: column;
+  padding: 1rem;
+ 
 }
 
 
 /*=============== Section-Content 3 ===============*/
 .section-content-book-3{
-  margin-top: 3rem;
+background-color: rgba(138, 170, 50, 0.262);
+margin-top: 3rem;
+
 }
+
+.booking-stip{
+background-color: rgba(12, 12, 12, 0.262);
+padding: 1rem;
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+gap: 2.5rem;
+
+
+}
+
+.stip {
+  background-color: rgba(234, 225, 225, 0.262);
+  
+}
+
