@@ -23,7 +23,7 @@
   background-repeat: no-repeat;
   background-position: center;
   background-size: cover;
-  display: flex;
+  display: grid;
   width: 100%;
   height: 800px;
 
@@ -34,7 +34,7 @@
 display: flex;
 flex-direction: column;
 padding: 3rem;
-  width: 400px;
+ 
   
 }
 
@@ -47,6 +47,20 @@ padding: 3rem;
   border: none;
   cursor: pointer;
   margin-top: 1rem;
+
+}
+
+.foot{
+  background-color: rgba(12, 12, 12, 0.262);
+  padding: 1rem;
+ 
+}
+
+
+.items1-foot-sample{
+  background-color: rgba(208, 12, 12, 0.663);
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
 
 }
 /*=============== Section-Content 2 ===============*/
