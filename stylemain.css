@@ -14,10 +14,11 @@
   gap: 1rem;
   flex-wrap: wrap;
   justify-content: center;
+  background-color: blue;
 }
 
 .container-content-1{
-  background-color: rgba(12, 12, 12, 0.262);
+
   background-image: url("images/Taxi-cclex.png");
   background-blend-mode: multiply;
   background-repeat: no-repeat;
@@ -41,19 +42,21 @@
   
 }
 
+.container-content-1 .item-content{
+  display: flex;
+  justify-content: start;
+ 
+}
 
 .items1{
 display: flex;
 flex-direction: column;
-padding: 3rem;
+padding: 1rem;
+
  
 }
 
 
-.foot{
-  background-color: rgba(34, 37, 35, 0.334);
- 
-}
 
 .items1 button {
   width: 100%;
@@ -63,9 +66,18 @@ padding: 3rem;
   border: none;
   cursor: pointer;
   margin-top: 1rem;
-
+ 
 }
 
+.btn-content{
+  width: 250px;
+  align-self: self-start;
+}
+
+.foot{
+  background-color: rgba(34, 37, 35, 0.334);
+ 
+}
 
 
 
