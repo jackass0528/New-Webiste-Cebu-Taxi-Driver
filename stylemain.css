@@ -108,3 +108,23 @@ gap: 2.5rem;
   
 }
 
+/*=============== Section-Content 4 ===============*/
+.section-content-book-4 {
+  background-color: rgba(12, 12, 12, 0.262);
+  margin-top: 3rem;
+  padding: 1rem;
+ 
+}
+
+.BTN-items4{
+padding: 1rem;
+display: flex;
+flex-wrap: nowrap;
+justify-content: center;
+width: 350px;
+height: 80px;
+}
+
+.BTN-items4 button{
+  margin: 10px;
+}
