@@ -340,7 +340,7 @@ a {
   background-color: var(--black-color);
   color: var(--white-color);
   padding: 2rem 1rem;
-  text-align: center;
+  text-align: start;
   font-size: .875rem;
 }
 
