@@ -340,6 +340,10 @@ a {
   background-color: var(--black-color);
   color: var(--white-color);
   font-size: .875rem;
+ 
+}
+
+.footer__link{
   color: white;
 }
 
