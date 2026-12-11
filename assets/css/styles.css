@@ -349,11 +349,14 @@ a {
 
 }
 
-
+/*=============== Footer ul li ===============*/
 li{
   margin-top: 10px;
 }
 
+ul{
+  margin-bottom: 10px;
+}
 
 
 .footer__container{
