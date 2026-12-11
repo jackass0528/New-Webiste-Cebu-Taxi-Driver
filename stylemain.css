@@ -42,20 +42,14 @@
   
 }
 
-.container-content-1 .item-content{
-  display: flex;
-  justify-content: start;
- 
-}
 
+/*=============== ITEM BUTTON FOR ALL===============*/
 .items1{
 display: flex;
 flex-direction: column;
 padding: 1rem;
 
- 
 }
-
 
 
 .items1 button {

@@ -337,16 +337,17 @@ a {
 
 /*=============== Footer ===============*/
 .footer {
-  display: flex;
-  flex-wrap: nowrap;
-  justify-self: start         ;
+
   background-color: var(--black-color);
   color: var(--white-color);
-  padding: 2rem 1rem;
-  text-align: center;
   font-size: .875rem;
 }
 
+.footer__container{
+  display: grid;
+ grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+padding: 1rem;
+}
 
 
 
