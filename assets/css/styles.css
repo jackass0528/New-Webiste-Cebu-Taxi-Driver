@@ -337,10 +337,10 @@ a {
 
 /*=============== Footer ===============*/
 .footer {
-
   background-color: var(--black-color);
   color: var(--white-color);
   font-size: .875rem;
+  color: white;
 }
 
 .footer__container{
