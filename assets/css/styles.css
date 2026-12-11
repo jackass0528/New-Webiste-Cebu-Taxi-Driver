@@ -340,17 +340,28 @@ a {
   background-color: var(--black-color);
   color: var(--white-color);
   font-size: .875rem;
+
  
 }
 
 .footer__link{
   color: white;
+
 }
+
+
+li{
+  margin-top: 10px;
+}
+
+
 
 .footer__container{
   display: grid;
  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
 padding: 1rem;
+
+
 }
 
 
