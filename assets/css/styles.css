@@ -337,10 +337,13 @@ a {
 
 /*=============== Footer ===============*/
 .footer {
+  display: flex;
+  flex-wrap: nowrap;
+  justify-self: start         ;
   background-color: var(--black-color);
   color: var(--white-color);
   padding: 2rem 1rem;
-  text-align: start;
+  text-align: center;
   font-size: .875rem;
 }
 
