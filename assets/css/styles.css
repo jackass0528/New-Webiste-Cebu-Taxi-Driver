@@ -349,23 +349,6 @@ a {
 
 }
 
-/*=============== Footer ul li ===============*/
-li{
-  margin-top: 10px;
-}
-
-ul{
-  margin-bottom: 10px;
-}
-
-
-.footer__container{
-  display: grid;
- grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-padding-top: 1rem;
-
-
-}
 
 
 
