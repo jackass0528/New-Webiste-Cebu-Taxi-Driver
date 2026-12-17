@@ -1,0 +1,658 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <!--=============== REMIXICONS ===============-->
+      <link href="https://cdn.jsdelivr.net/npm/remixicon@3.2.0/fonts/remixicon.css" rel="stylesheet">
+
+      <!--=============== CSS ===============-->
+      <link rel="stylesheet" href="assets/css/styles.css">
+      <link rel="stylesheet" href="stylemain.css">
+<title>Moalboal & Kawasan Falls Adventure</title>
+
+<style>
+
+
+
+
+
+
+
+.hero {
+    min-height: 600px;
+    background:
+    linear-gradient(rgba(0,35,48,.55),
+    rgba(0,35,48,.55)),
+    url("https://images.unsplash.com/photo-1510414842594-a61c69b5ae57");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 60px 20px;
+}
+
+.hero-content {
+    max-width: 850px;
+    margin: auto;
+}
+
+.hero h1 {
+    font-size: 52px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 19px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: #00bfa6;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #008f83;
+}
+
+section {
+    padding: 75px 8%;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 34px;
+    margin-bottom: 18px;
+    color: #06485a;
+}
+
+.subtitle {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 45px;
+    line-height: 1.7;
+    color: #627980;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,.08);
+}
+
+.card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 25px;
+}
+
+.card h3 {
+    margin-bottom: 12px;
+    color: #087e8b;
+}
+
+.card p {
+    line-height: 1.7;
+    color: #627980;
+}
+
+.highlights {
+    background: #e5f6f5;
+}
+
+.highlight-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+    text-align: center;
+}
+
+.highlight {
+    background: white;
+    padding: 28px 15px;
+    border-radius: 12px;
+}
+
+.highlight h3 {
+    color: #009b91;
+    margin-bottom: 10px;
+}
+
+.itinerary {
+    max-width: 800px;
+    margin: auto;
+}
+
+.day {
+    padding: 22px;
+    margin-bottom: 15px;
+    border-left: 5px solid #00bfa6;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 3px 12px rgba(0,0,0,.05);
+}
+
+.day h3 {
+    color: #087e8b;
+    margin-bottom: 10px;
+}
+
+.day p {
+    line-height: 1.7;
+}
+
+.booking {
+    background: linear-gradient(120deg, #06485a, #009b91);
+    text-align: center;
+    color: white;
+}
+
+.booking h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.booking p {
+    margin-bottom: 30px;
+    line-height: 1.7;
+}
+
+.booking .btn {
+    background: white;
+    color: #06485a;
+}
+
+footer {
+    background: #032e3b;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    line-height: 1.8;
+}
+
+@media(max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0 7px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    section {
+        padding: 55px 6%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+  <!--=============== HEADER ===============-->
+      <header class="header">
+         <nav class="nav container">
+            <div class="nav__data">
+               <a href="index.html" class="nav__logo">
+                  <i class="ri-planet-line"></i> Cebu Taxi Dirver
+               </a>
+               
+               <div class="nav__toggle" id="nav-toggle">
+                  <i class="ri-menu-line nav__burger"></i>
+                  <i class="ri-close-line nav__close"></i>
+               </div>
+            </div>
+
+ <!--=============== NAV MENU ===============-->
+            <div class="nav__menu" id="nav-menu">
+               <ul class="nav__list">
+                  <li><a href="#" class="nav__link">Home</a></li>
+
+                  <li><a href="#" class="nav__link">About Us</a></li>
+
+                   <!--=============== DROPDOWN 1 ===============-->
+                  <li class="dropdown__item">
+                     <div class="nav__link">
+                        Transfer <i class="ri-arrow-down-s-line dropdown__arrow"></i>
+                     </div>
+
+                     <ul class="dropdown__menu">
+                        <li>
+                           <a href="#" class="dropdown__link">
+                              <i></i> City Transfer
+                           </a>                          
+                        </li>
+
+                        <li>
+                           <a href="#" class="dropdown__link">
+                              <i></i> Out of City Transfer
+                           </a>
+                        </li>
+
+                          <li>
+                           <a href="#" class="dropdown__link">
+                              <i></i> Out of Cebu Transfer
+                           </a>
+                        </li>
+
+                     </ul>
+                  </li>
+
+           <!--=============== DROPDOWN 2 ===============-->
+                  <li class="dropdown__item">
+                     <div class="nav__link">
+                        Private Tour<i class="ri-arrow-down-s-line dropdown__arrow"></i>
+                     </div>
+
+                     <ul class="dropdown__menu">
+                        <li>
+                           <a href="#" class="dropdown__link">
+                              <i></i> Cebu Island Hopping
+                           </a>                          
+                        </li>
+
+                        
+
+                        <!--=============== DROPDOWN SUBMENU ===============-->
+                        <li class="dropdown__subitem">
+                           <div class="dropdown__link">
+                              <i></i> Cebu Tour <i class="ri-add-line dropdown__add"></i>
+                           </div>
+
+                           <ul class="dropdown__submenu">
+                              <li>
+                                 <a href="Cebu_Taxi_City_Tour.html" class="dropdown__sublink">
+                                    <i class="ri-file-list-line"></i> Cebu City Tour
+                                 </a>
+                              </li>
+                                 <li>
+                                 <a href="#" class="dropdown__sublink">
+                                    <i class="ri-file-list-line"></i> Half day Cebu City Tour
+                                 </a>
+                              </li>
+      
+                              <li>
+                                 <a href="Taxi_Moalboal_kawasan_Tour.html" class="dropdown__sublink">
+                                    <i class="ri-cash-line"></i> Moalboal and Kawasan falls
+                                 </a>
+                              </li>
+      
+                              <li>
+                                 <a href="#" class="dropdown__sublink">
+                                    <i class="ri-refund-2-line"></i> Refunds
+                                 </a>
+                              </li>
+                           </ul>
+                        </li>
+                     </ul>
+                  </li>
+                  <!--=============== DROPDOWN 3 ===============-->
+                  <li class="dropdown__item">
+                     <div class="nav__link">
+                        Island Tour<i class="ri-arrow-down-s-line dropdown__arrow"></i>
+                     </div>
+
+                     <ul class="dropdown__menu">
+                        <li>
+                           <a href="#" class="dropdown__link">
+                              <i></i> Cebu Island Hopping
+                           </a>                          
+                        </li>
+
+                        <li>
+                           <a href="#" class="dropdown__link">
+                              <i></i> Transactions
+                           </a>
+                        </li>
+                        
+
+                        <!--=============== DROPDOWN SUBMENU ===============-->
+                        <li class="dropdown__subitem">
+                           <div class="dropdown__link">
+                              <i></i> Bohol Tour <i class="ri-add-line dropdown__add"></i>
+                           </div>
+
+                           <ul class="dropdown__submenu">
+                              <li>
+                                 <a href="#" class="dropdown__sublink">
+                                    <i class="ri-file-list-line"></i> Documents
+                                 </a>
+                              </li>
+      
+                              <li>
+                                 <a href="#" class="dropdown__sublink">
+                                    <i class="ri-cash-line"></i> Payments
+                                 </a>
+                              </li>
+      
+                              <li>
+                                 <a href="#" class="dropdown__sublink">
+                                    <i class="ri-refund-2-line"></i> Refunds
+                                 </a>
+                              </li>
+                           </ul>
+                        </li>
+                     </ul>
+                  </li>
+                  
+                  <li><a href="#" class="nav__link">Products</a></li>
+
+                 
+
+                  <li><a href="Contact.html" class="nav__link">Contact</a></li>
+               </ul>
+            </div>
+         </nav>
+      </header>
+
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h1>MOALBOAL & KAWASAN FALLS ADVENTURE</h1>
+        <p>
+        Experience the breathtaking Sardines Run of Moalboal
+        and the thrilling Canyoneering Adventure at Kawasan Falls.
+        Discover the natural beauty of Cebu!
+        </p>
+        <a href="#contact" class="btn">BOOK YOUR ADVENTURE</a>
+    </div>
+</section>
+
+<section id="activities">
+    <h2 class="section-title">Explore Cebu's Best Adventures</h2>
+    <p class="subtitle">
+        Enjoy an unforgettable combination of underwater wonders,
+        crystal-clear waters, tropical scenery, and exciting outdoor activities.
+    </p>
+
+    <div class="cards">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5"
+            alt="Underwater adventure">
+            <div class="card-content">
+                <h3>Moalboal Sardines Run</h3>
+                <p>
+                Witness thousands of shimmering sardines swimming
+                together in massive underwater formations.
+                Enjoy snorkeling and discover the beautiful marine
+                life of Moalboal.
+                </p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1432405972618-c60b0225b8f9"
+            alt="Waterfall adventure">
+            <div class="card-content">
+                <h3>Kawasan Falls</h3>
+                <p>
+                Experience the stunning turquoise waters and
+                beautiful tropical surroundings of Kawasan Falls.
+                A perfect destination for nature lovers and adventure seekers.
+                </p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee"
+            alt="Outdoor adventure">
+            <div class="card-content">
+                <h3>Canyoneering Adventure</h3>
+                <p>
+                Enjoy an exciting journey through rivers, natural pools,
+                waterfalls, and canyon trails. Experience an adrenaline-filled
+                adventure with accredited local guides.
+                </p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="highlights">
+    <h2 class="section-title">Tour Highlights</h2>
+    <p class="subtitle">Make unforgettable memories in Southern Cebu.</p>
+
+    <div class="highlight-grid">
+        <div class="highlight">
+            <h3>🐟 Sardines Run</h3>
+            <p>Explore the underwater sardine spectacle.</p>
+        </div>
+
+        <div class="highlight">
+            <h3>🐢 Marine Life</h3>
+            <p>Discover beautiful tropical sea life.</p>
+        </div>
+
+        <div class="highlight">
+            <h3>💦 Waterfalls</h3>
+            <p>Enjoy refreshing turquoise waters.</p>
+        </div>
+
+        <div class="highlight">
+            <h3>🌴 Adventure</h3>
+            <p>Experience thrilling canyoneering.</p>
+        </div>
+    </div>
+</section>
+
+<section id="itinerary">
+    <h2 class="section-title">Sample Tour Itinerary</h2>
+    <p class="subtitle">
+        A sample full-day Southern Cebu adventure.
+        Actual schedules depend on travel conditions and activity availability.
+    </p>
+
+    <div class="itinerary">
+
+        <div class="day">
+            <h3>Early Morning – Hotel Pick-up</h3>
+            <p>Meet your driver and begin your journey to Moalboal.</p>
+        </div>
+
+        <div class="day">
+            <h3>Morning – Moalboal Sardines Run</h3>
+            <p>Enjoy snorkeling and witness the spectacular sardine shoal.</p>
+        </div>
+
+        <div class="day">
+            <h3>Late Morning – Travel to Badian</h3>
+            <p>Proceed to the Kawasan Falls canyoneering jump-off area.</p>
+        </div>
+
+        <div class="day">
+            <h3>Afternoon – Kawasan Canyoneering</h3>
+            <p>Experience the guided river adventure, natural pools,
+            waterfalls, and optional jumps where permitted.</p>
+        </div>
+
+        <div class="day">
+            <h3>Late Afternoon – Return to Cebu City</h3>
+            <p>Relax during your return transfer after an unforgettable adventure.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="booking" id="contact">
+    <h2>Ready for Your Cebu Adventure?</h2>
+    <p>
+        Explore Moalboal and Kawasan Falls with us!
+        Book your private tour and create unforgettable memories.
+    </p>
+    <a href="https://wa.me/639000000000" class="btn">
+        BOOK NOW
+    </a>
+</section>
+
+<!--=============== FOOTER ===============-->
+
+<footer class="footer">
+         <div class="footer__container container">
+ 
+               
+        <div class="Footer1 Footer__list">
+         <h3>Transfer </h3>
+            <ul class="footer__list">
+              
+               <li>
+                  <a href="#" class="footer__link">City Transfer</a>
+               </li>
+
+               <li>
+                  <a href="#" class="footer__link">Out of Cebu</a>
+               </li>
+
+                <li>
+                  <a href="#" class="footer__link">Out of City</a>
+               </li>
+
+            </ul>
+
+       </div>
+
+         <div class="Footer2 Footer__list">
+            <h3>Private Tour</h3>
+            <ul class="footer__list">
+              
+               <li>
+                  <a href="#" class="footer__link">Company</a>
+               </li>
+
+               <li>
+                  <a href="#" class="footer__link">Users</a>
+               </li>
+
+            </ul>
+
+       </div>
+
+                <div class="Footer2 Footer__list">
+            <h3>Island Tour</h3>
+            <ul class="footer__list">
+              
+               <li>
+                  <a href="#" class="footer__link">Cebu Island Tour</a>
+               </li>
+
+                  <li>
+                  <a href="#" class="footer__link">Bantayan Island</a>
+               </li>
+
+               <li>
+                  <a href="#" class="footer__link">Bohol Tour</a>
+               </li>
+
+            </ul>
+
+       </div>
+
+         <div class="Footer3 Footer__list">
+            <h3>Book Your Tour </h3>
+            <ul class="footer__list">
+              
+               <li>
+                  <a href="#" class="footer__link">Company</a>
+               </li>
+
+               <li>
+                  <a href="#" class="footer__link">Users</a>
+               </li>
+
+            </ul>
+
+       </div>
+         <div class="Footer4 Footer__list">
+            <h3>Airport Transfer Any Point of Cebu or Outside Cebu</h3>
+            <ul class="footer__list">
+              
+               <li>
+                  <a href="#" class="footer__link">Company</a>
+               </li>
+
+               <li>
+                  <a href="#" class="footer__link">Users</a>
+               </li>
+
+            </ul>
+
+       </div>
+
+           <div class="Footer5 Footer__list">
+            <h3>Legitimate</h3>
+            <ul class="footer__list">
+              
+               <li>
+                  <a href="#" class="footer__link">Terms Of Services</a>
+               </li>
+
+               <li>
+                  <a href="#" class="footer__link">Privacy Policy</a>
+               </li>
+                <li>
+                  <a href="#" class="footer__link">About Us</a>
+               </li>
+
+            </ul>
+
+       </div>
+       
+       
+   
+            <div class="Footer6 footer__social">
+               <a href="#" target="_blank" class="footer__social-link">
+                  <i class="ri-facebook-fill"></i>
+               </a>
+
+               <a href="#" target="_blank" class="footer__social-link">
+                  <i class="ri-instagram-line"></i>
+               </a>
+
+               <a href="#" target="_blank" class="footer__social-link">
+                  <i class="ri-twitter-fill"></i>
+               </a>
+            </div>
+             
+
+            <span class="footer__copy">&#169; 2026. All rigths reserved.</span>
+         </div>
+
+ </div>
+</footer>
+
+   <!--=============== MAIN JS ===============-->
+      <script src="assets/js/main.js"></script>
+
+
+</body>
+</html>
