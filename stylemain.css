@@ -102,8 +102,7 @@ gap: 2.5rem;
   
 }
 
-
-/*=============== Section-Content 4 ===============*/
+/*=============== Section-Content 4 
 .section-content-book-4 {
   background-color: rgba(12, 12, 12, 0.262);
   margin-top: 3rem;
@@ -125,14 +124,8 @@ height: 80px;
   margin: 10px;
 }
 
-/*=============== Section-Content 5 ===============*/
-.section-content-book-5 {
-  background-color: rgba(12, 12, 12, 0.262);
-  margin-top: 3rem;
-  padding: 1rem;
-  margin: 20px;
- 
-}
+
+===============*/
 
 
 
