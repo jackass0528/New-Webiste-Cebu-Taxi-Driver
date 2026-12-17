@@ -33,7 +33,16 @@
   margin-top: 50px;
 }
 
-
+.main_footer{
+background-color: rgba(0, 0, 0, 0.648);
+height: fit-content;
+margin-top: 22rem;
+color: white;
+}
+.main_list ul{
+  display: flex;
+  flex-wrap: wrap;
+}
 
 /*=============== ITEM BUTTON FOR ALL ===============*/
 .items1{
