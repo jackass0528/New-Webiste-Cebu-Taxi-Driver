@@ -67,7 +67,7 @@ padding: 1rem;
 
 
 
-/*=============== Section-Content 2
+/*=============== Section-Content 2 ===============*/
 .section-content-book-2{
   background-color: rgba(12, 12, 12, 0.262);
   margin-top: 3rem;
@@ -78,8 +78,8 @@ padding: 1rem;
  
 }
 
- ===============*/
-/*=============== Section-Content 3 
+
+/*=============== Section-Content 3   ===============*/
 .section-content-book-3{
 background-color: rgba(138, 170, 50, 0.262);
 margin-top: 3rem;
@@ -101,9 +101,9 @@ gap: 2.5rem;
   background-color: rgba(234, 225, 225, 0.262);
   
 }
-  ===============*/
 
-/*=============== Section-Content 4 
+
+/*=============== Section-Content 4 ===============*/
 .section-content-book-4 {
   background-color: rgba(12, 12, 12, 0.262);
   margin-top: 3rem;
@@ -124,7 +124,20 @@ height: 80px;
 .BTN-items4 button{
   margin: 10px;
 }
-===============*/
+
+/*=============== Section-Content 5 ===============*/
+.section-content-book-5 {
+  background-color: rgba(12, 12, 12, 0.262);
+  margin-top: 3rem;
+  padding: 1rem;
+  margin: 20px;
+ 
+}
+
+
+
+
+
 /*=============== Footer ul li ===============*/
 li{
   margin-top: 10px;
