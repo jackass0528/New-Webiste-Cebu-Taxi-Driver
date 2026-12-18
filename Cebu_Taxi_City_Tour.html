@@ -10,9 +10,199 @@
       <!--=============== CSS ===============-->
       <link rel="stylesheet" href="assets/css/styles.css">
       <link rel="stylesheet" href="stylemain.css">
-       <link rel="stylesheet" href="assets/css/Cebu_Taxi_City_tour.css">
+      
 <title>Cebu Taxi City Tour</title>
+<style>
 
+.hero {
+    min-height: 600px;
+    background:
+    linear-gradient(rgba(0,35,48,.55),
+    rgba(0,35,48,.55)),
+    url("images/Siraogardenfriends.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 60px 20px;
+}
+
+.hero-content {
+    max-width: 850px;
+    margin: auto;
+}
+
+.hero h1 {
+    font-size: 52px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 19px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: #00bfa6;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #008f83;
+}
+
+section {
+    padding: 75px 8%;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 34px;
+    margin-bottom: 18px;
+    color: #06485a;
+}
+
+.subtitle {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 45px;
+    line-height: 1.7;
+    color: #627980;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,.08);
+}
+
+.card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 25px;
+}
+
+.card h3 {
+    margin-bottom: 12px;
+    color: #087e8b;
+}
+
+.card p {
+    line-height: 1.7;
+    color: #627980;
+}
+
+.highlights {
+    background: #e5f6f5;
+}
+
+.highlight-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+    text-align: center;
+}
+
+.highlight {
+    background: white;
+    padding: 28px 15px;
+    border-radius: 12px;
+}
+
+.highlight h3 {
+    color: #009b91;
+    margin-bottom: 10px;
+}
+
+.itinerary {
+    max-width: 800px;
+    margin: auto;
+}
+
+.day {
+    padding: 22px;
+    margin-bottom: 15px;
+    border-left: 5px solid #00bfa6;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 3px 12px rgba(0,0,0,.05);
+}
+
+.day h3 {
+    color: #087e8b;
+    margin-bottom: 10px;
+}
+
+.day p {
+    line-height: 1.7;
+}
+
+.booking {
+    background: linear-gradient(120deg, #06485a, #009b91);
+    text-align: center;
+    color: white;
+}
+
+.booking h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.booking p {
+    margin-bottom: 30px;
+    line-height: 1.7;
+}
+
+.booking .btn {
+    background: white;
+    color: #06485a;
+}
+
+
+@media(max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0 7px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    section {
+        padding: 55px 6%;
+    }
+}
+
+
+</style>
 
 </head>
 
