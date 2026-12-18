@@ -1,43 +1,212 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-     <meta charset="UTF-8">
-      <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
       <!--=============== REMIXICONS ===============-->
       <link href="https://cdn.jsdelivr.net/npm/remixicon@3.2.0/fonts/remixicon.css" rel="stylesheet">
 
       <!--=============== CSS ===============-->
       <link rel="stylesheet" href="assets/css/styles.css">
       <link rel="stylesheet" href="stylemain.css">
-     
+<title>Cebu Taxi City Tour</title>
 
-      <title>Cebu Taxi Driver</title>
-<title>Cebu City Tour</title>
 <style>
 
-body{font-family:Arial,sans-serif;background:#f5f7f9;color:#222}
-.Cebu_City_Tour{min-height:70vh;padding-top:120px 8%;margin-top: 80px;color:rgb(11, 11, 11);
-}
-.Cebu_City_Tour h1{font-size:clamp(2.5rem,7vw,5rem);margin-bottom:15px; text-align: center;}
-.Cebu_City_Tour p{font-size:1.2rem;text-align: center;}
-.Tour_Content{padding:55px 8%; margin-top: 20px;}
-.title{text-align:center;margin-bottom:30px;color:#124e66}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:25px}
-.card{background:white;border-radius:14px;overflow:hidden;box-shadow:0 5px 18px #0002;transition:.3s}
-.card:hover{transform:translateY(-7px)}
-.card img{width:100%;height:190px;object-fit:cover}
-.card div{padding:18px}
-.card h2{color:#e66a2c;margin-bottom:8px}
-.card p{line-height:1.5;color:#555}
 
+.hero {
+    min-height: 600px;
+    background:
+    linear-gradient(rgba(0,35,48,.55),
+    rgba(0,35,48,.55)),
+    url("images/Sirao-garden.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 60px 20px;
+}
+
+.hero-content {
+    max-width: 850px;
+    margin: auto;
+}
+
+.hero h1 {
+    font-size: 52px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 19px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: #00bfa6;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #008f83;
+}
+
+section {
+    padding: 75px 8%;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 34px;
+    margin-bottom: 18px;
+    color: #06485a;
+}
+
+.subtitle {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 45px;
+    line-height: 1.7;
+    color: #627980;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,.08);
+}
+
+.card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 25px;
+}
+
+.card h3 {
+    margin-bottom: 12px;
+    color: #087e8b;
+}
+
+.card p {
+    line-height: 1.7;
+    color: #627980;
+}
+
+.highlights {
+    background: #e5f6f5;
+}
+
+.highlight-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+    text-align: center;
+}
+
+.highlight {
+    background: white;
+    padding: 28px 15px;
+    border-radius: 12px;
+}
+
+.highlight h3 {
+    color: #009b91;
+    margin-bottom: 10px;
+}
+
+.itinerary {
+    max-width: 800px;
+    margin: auto;
+}
+
+.day {
+    padding: 22px;
+    margin-bottom: 15px;
+    border-left: 5px solid #00bfa6;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 3px 12px rgba(0,0,0,.05);
+}
+
+.day h3 {
+    color: #087e8b;
+    margin-bottom: 10px;
+}
+
+.day p {
+    line-height: 1.7;
+}
+
+.booking {
+    background: linear-gradient(120deg, #06485a, #009b91);
+    text-align: center;
+    color: white;
+}
+
+.booking h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.booking p {
+    margin-bottom: 30px;
+    line-height: 1.7;
+}
+
+.booking .btn {
+    background: white;
+    color: #06485a;
+}
+
+
+@media(max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0 7px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    section {
+        padding: 55px 6%;
+    }
+}
 </style>
 </head>
+
 <body>
 
-      <!--=============== HEADER ===============-->
+  <!--=============== HEADER ===============-->
       <header class="header">
          <nav class="nav container">
             <div class="nav__data">
@@ -73,13 +242,13 @@ body{font-family:Arial,sans-serif;background:#f5f7f9;color:#222}
 
                         <li>
                            <a href="#" class="dropdown__link">
-                              <i></i> Out of City Transfer
+                              <i></i> Cebu South Transfer
                            </a>
                         </li>
 
                           <li>
                            <a href="#" class="dropdown__link">
-                              <i></i> Out of Cebu Transfer
+                              <i></i> Cebu North Transfer
                            </a>
                         </li>
 
@@ -98,6 +267,7 @@ body{font-family:Arial,sans-serif;background:#f5f7f9;color:#222}
                               <i></i> Cebu Island Hopping
                            </a>                          
                         </li>
+
                         
 
                         <!--=============== DROPDOWN SUBMENU ===============-->
@@ -118,7 +288,7 @@ body{font-family:Arial,sans-serif;background:#f5f7f9;color:#222}
                                  </a>
                               </li>
       
-                               <li>
+                              <li>
                                  <a href="Taxi_Moalboal_kawasan_Tour.html" class="dropdown__sublink">
                                     <i class="ri-cash-line"></i> Moalboal and Kawasan falls
                                  </a>
@@ -148,7 +318,7 @@ body{font-family:Arial,sans-serif;background:#f5f7f9;color:#222}
 
                         <li>
                            <a href="#" class="dropdown__link">
-                              <i></i> Transactions
+                              <i></i> Cebu Island Hopping
                            </a>
                         </li>
                         
@@ -162,29 +332,25 @@ body{font-family:Arial,sans-serif;background:#f5f7f9;color:#222}
                            <ul class="dropdown__submenu">
                               <li>
                                  <a href="#" class="dropdown__sublink">
-                                    <i class="ri-file-list-line"></i> Documents
+                                    <i class="ri-file-list-line"></i> Bohol CounrtySide Tour
                                  </a>
                               </li>
       
                               <li>
                                  <a href="#" class="dropdown__sublink">
-                                    <i class="ri-cash-line"></i> Payments
+                                    <i class="ri-cash-line"></i> Bohol Mirror Of The World + Panglao Island Day Tour
                                  </a>
                               </li>
       
                               <li>
                                  <a href="#" class="dropdown__sublink">
-                                    <i class="ri-refund-2-line"></i> Refunds
+                                    <i class="ri-refund-2-line"></i> Bohol Chocolate Hills - Countryside Day Tour
                                  </a>
                               </li>
                            </ul>
                         </li>
                      </ul>
                   </li>
-                  
-                  <li><a href="#" class="nav__link">Products</a></li>
-
-                 
 
                   <li><a href="Contact.html" class="nav__link">Contact</a></li>
                </ul>
@@ -192,68 +358,193 @@ body{font-family:Arial,sans-serif;background:#f5f7f9;color:#222}
          </nav>
       </header>
 
-<div class="Cebu_City_Tour">
-  <h1>Discover Cebu City</h1>
-  <p>History, culture, nature, food, and unforgettable adventures</p>
-</dive>
 
-<section class="Tour_Content">
-  <h2 class="title">Top Cebu City Tourist Spots</h2>
-
-  <div class="grid">
-    <article class="card">
-      <img src="images/Magellan’s Cross Beneath Cebu’s Painted Dome.png">
-      <div><h2>Magellan’s Cross</h2>
-      <p>A historic landmark believed to mark the arrival of Christianity in Cebu.</p></div>
-    </article>
-
-    <article class="card">
-      <img src="images/Sto. Niño Church and Statue in Cebu.png">
-      <div><h2>Basilica Minore del Sto. Niño</h2>
-      <p>Visit Cebu’s oldest Roman Catholic church and the home of the Santo Niño.</p></div>
-    </article>
-
-    <article class="card">
-      <img src="images/Fort San Pedro Under Philippine Skies.png">
-      <div><h2>Fort San Pedro</h2>
-      <p>A Spanish-era fort featuring beautiful gardens, stone walls, and museums.</p></div>
-    </article>
-
-    <article class="card">
-      <img src="images/Cebu Taoist Temple in Bloom.png">
-      <div><h2>Cebu Taoist Temple</h2>
-      <p>Enjoy peaceful surroundings and panoramic views of Cebu City.</p></div>
-    </article>
-
-    <article class="card">
-      <img src="images/Temple_of_leah.jpg">
-      <div><h2>Temple of Leah</h2>
-      <p>A grand Roman-inspired temple built as a symbol of eternal love.</p></div>
-    </article>
-
-    <article class="card">
-      <img src="images/Sirao-garden.jpg">
-      <div><h2>Sirao Garden</h2>
-      <p>A colorful mountain garden famous for flowers and scenic photo spots.</p></div>
-    </article>
-
-    <article class="card">
-      <img src="images/cebu_tops.jpg">
-      <div><h2>TOPS Cebu</h2>
-      <p>Relax while enjoying a breathtaking view of Cebu City, especially at night.</p></div>
-    </article>
-
-    <article class="card">
-      <img src="images/Carbon_market.jpg">
-      <div><h2>Carbon Market</h2>
-      <p>Experience local life, fresh products, street food, and Cebuano culture.</p></div>
-    </article>
-  </div>
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h1>Cebu Taxi City Tour</h1>
+        <p>
+        Discover Cebu's famous tourist attractions
+        with comfortable and affordable taxi services.
+        </p>
+        <a href="#contact" class="btn">BOOK NOW</a>
+    </div>
 </section>
 
+<section id="activities">
+    <h2 class="section-title">Cebu City Tour Destinations</h2>
+    <p class="subtitle">
+        Experience the beauty, culture and history of Cebu.
+    </p>
 
+    <div class="cards">
 
- <!--=============== FOOTER ===============-->
+        <div class="card">
+            <img src="images/Sirao_garden.jpg"
+            alt="Underwater adventure">
+            <div class="card-content">
+                <h3>Sirao Garden</h3>
+                <p>
+                Sirao Pictorial Garden, Cebu — featuring the famous giant open hands surrounded by colorful flowers, mountain views, and a beautiful wooden walkway.
+                </p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="images/"
+            alt="Waterfall adventure">
+            <div class="card-content">
+                <h3>Tops of Cebu</h3>
+                <p>
+               Featuring a breathtaking panoramic view of Cebu City, beautiful coastline, mountain scenery, and a spectacular sunset.
+                </p>
+            </div>
+        </div>
+
+             <div class="card">
+            <img src="images/Tropical Waterfall Paradise in Turquoise Waters.png"
+            alt="Waterfall adventure">
+            <div class="card-content">
+                <h3>Kawasan Falls</h3>
+                <p>
+                Experience the stunning turquoise waters and
+                beautiful tropical surroundings of Kawasan Falls.
+                A perfect destination for nature lovers and adventure seekers.
+                </p>
+            </div>
+        </div>
+
+             <div class="card">
+            <img src="images/Tropical Waterfall Paradise in Turquoise Waters.png"
+            alt="Waterfall adventure">
+            <div class="card-content">
+                <h3>Kawasan Falls</h3>
+                <p>
+                Experience the stunning turquoise waters and
+                beautiful tropical surroundings of Kawasan Falls.
+                A perfect destination for nature lovers and adventure seekers.
+                </p>
+            </div>
+        </div>
+
+             <div class="card">
+            <img src="images/Tropical Waterfall Paradise in Turquoise Waters.png"
+            alt="Waterfall adventure">
+            <div class="card-content">
+                <h3>Kawasan Falls</h3>
+                <p>
+                Experience the stunning turquoise waters and
+                beautiful tropical surroundings of Kawasan Falls.
+                A perfect destination for nature lovers and adventure seekers.
+                </p>
+            </div>
+        </div>
+
+             <div class="card">
+            <img src="images/Tropical Waterfall Paradise in Turquoise Waters.png"
+            alt="Waterfall adventure">
+            <div class="card-content">
+                <h3>Kawasan Falls</h3>
+                <p>
+                Experience the stunning turquoise waters and
+                beautiful tropical surroundings of Kawasan Falls.
+                A perfect destination for nature lovers and adventure seekers.
+                </p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="images/Tropical Canyoning Adventure at the Waterfall.png"
+            alt="Outdoor adventure">
+            <div class="card-content">
+                <h3>Canyoneering Adventure</h3>
+                <p>
+                Enjoy an exciting journey through rivers, natural pools,
+                waterfalls, and canyon trails. Experience an adrenaline-filled
+                adventure with accredited local guides.
+                </p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="highlights">
+    <h2 class="section-title">Tour Highlights</h2>
+    <p class="subtitle">Make unforgettable memories in Southern Cebu.</p>
+
+    <div class="highlight-grid">
+        <div class="highlight">
+            <h3>🐟 Sardines Run</h3>
+            <p>Explore the underwater sardine spectacle.</p>
+        </div>
+
+        <div class="highlight">
+            <h3>🐢 Marine Life</h3>
+            <p>Discover beautiful tropical sea life.</p>
+        </div>
+
+        <div class="highlight">
+            <h3>💦 Waterfalls</h3>
+            <p>Enjoy refreshing turquoise waters.</p>
+        </div>
+
+        <div class="highlight">
+            <h3>🌴 Adventure</h3>
+            <p>Experience thrilling canyoneering.</p>
+        </div>
+    </div>
+</section>
+
+<section id="itinerary">
+    <h2 class="section-title">Sample Tour Itinerary</h2>
+    <p class="subtitle">
+        A sample full-day Southern Cebu adventure.
+        Actual schedules depend on travel conditions and activity availability.
+    </p>
+
+    <div class="itinerary">
+
+        <div class="day">
+            <h3>Early Morning – Hotel Pick-up</h3>
+            <p>Meet your driver and begin your journey to Moalboal.</p>
+        </div>
+
+        <div class="day">
+            <h3>Morning – Moalboal Sardines Run</h3>
+            <p>Enjoy snorkeling and witness the spectacular sardine shoal.</p>
+        </div>
+
+        <div class="day">
+            <h3>Late Morning – Travel to Badian</h3>
+            <p>Proceed to the Kawasan Falls canyoneering jump-off area.</p>
+        </div>
+
+        <div class="day">
+            <h3>Afternoon – Kawasan Canyoneering</h3>
+            <p>Experience the guided river adventure, natural pools,
+            waterfalls, and optional jumps where permitted.</p>
+        </div>
+
+        <div class="day">
+            <h3>Late Afternoon – Return to Cebu City</h3>
+            <p>Relax during your return transfer after an unforgettable adventure.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="booking" id="contact">
+    <h2>Ready for Your Cebu Adventure?</h2>
+    <p>
+        Explore Moalboal and Kawasan Falls with us!
+        Book your private tour and create unforgettable memories.
+    </p>
+    <a href="https://wa.me/639000000000" class="btn">
+        BOOK NOW
+    </a>
+</section>
+
+<!--=============== FOOTER ===============-->
 
 <footer class="footer">
          <div class="footer__container container">
@@ -390,6 +681,7 @@ body{font-family:Arial,sans-serif;background:#f5f7f9;color:#222}
 
    <!--=============== MAIN JS ===============-->
       <script src="assets/js/main.js"></script>
+
 
 </body>
 </html>
