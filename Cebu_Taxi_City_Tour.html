@@ -204,6 +204,191 @@ section {
     section {
         padding: 55px 6%;
     }
+
+    .Price_Tag{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+    text-align: center;
+}
+
+}
+
+/*---------Price Tag -------------*/
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.rates-section {
+  max-width: 850px;
+  margin: auto;
+  padding: 25px 15px 110px;
+  font-family: Arial, sans-serif;
+  background: #fff;
+}
+
+.rates-section h2 {
+  font-size: 25px;
+  color: #333;
+  margin-bottom: 25px;
+}
+
+.rates-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.rate-card {
+  position: relative;
+  border: 2px solid #e2e6e5;
+  border-radius: 15px;
+  padding: 23px 8px;
+  text-align: center;
+  cursor: pointer;
+  min-height: 225px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  transition: .3s;
+}
+
+.rate-card input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.rate-card:hover {
+  border-color: #087653;
+  transform: translateY(-3px);
+}
+
+.rate-card:has(input:checked) {
+  border: 2px solid #087653;
+  background: #f6fffa;
+}
+
+.guest {
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 18px;
+}
+
+.rate-card h3 {
+  font-size: 27px;
+  color: #087653;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.per {
+  color: #777;
+  font-size: 15px;
+}
+
+.rate-card p {
+  color: #28849b;
+  font-size: 15px;
+  line-height: 1.6;
+  margin-top: 18px;
+}
+
+.best-value {
+  border: 2px solid #ff8055;
+}
+
+.best-label {
+  position: absolute;
+  top: -16px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #ff8055;
+  color: white;
+  padding: 7px 16px;
+  border-radius: 25px;
+  font-size: 13px;
+  white-space: nowrap;
+  font-weight: bold;
+}
+
+.best-value:has(input:checked) {
+  border-color: #ff8055;
+  background: #fffaf7;
+}
+
+.book-fixed {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: #ff8055;
+  padding: 20px;
+  text-align: center;
+  z-index: 100;
+}
+
+.book-fixed a {
+  color: white;
+  text-decoration: none;
+  font-size: 23px;
+  font-weight: bold;
+  display: block;
+}
+
+.book-fixed:hover {
+  background: #f16e45;
+}
+
+/* Mobile responsive */
+
+@media (max-width: 600px) {
+
+  .rates-section {
+    padding: 20px 12px 100px;
+  }
+
+  .rates-container {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+  }
+
+  .rate-card {
+    min-height: 205px;
+    padding: 15px 4px;
+    border-radius: 13px;
+  }
+
+  .guest {
+    font-size: 13px;
+    margin-bottom: 15px;
+  }
+
+  .rate-card h3 {
+    font-size: 20px;
+  }
+
+  .per {
+    font-size: 13px;
+  }
+
+  .rate-card p {
+    font-size: 12px;
+    margin-top: 15px;
+  }
+
+  .best-label {
+    font-size: 11px;
+    padding: 6px 10px;
+  }
+
+  .book-fixed a {
+    font-size: 20px;
+  }
 }
 
 
@@ -369,6 +554,8 @@ section {
 
        <!--=============== CONTENT SECTION ===============-->
 
+
+       
 <section class="hero" id="home">
     <div class="hero-content">
         <h1>Cebu Taxi City Tour</h1>
@@ -519,6 +706,9 @@ section {
     </div>
 </section>
 
+
+ <!--=============== SAMPLE TOUR ITINERARY ===============-->
+
 <section id="itinerary">
     <h2 class="section-title">Sample Tour Itinerary</h2>
     <p class="subtitle">
@@ -556,6 +746,51 @@ section {
 
     </div>
 </section>
+
+ <!--=============== PRICE TAG===============-->
+
+
+<section class="rates-section">
+
+  <h2>Rates</h2>
+
+  <div class="rates-container">
+
+    <label class="rate-card selected">
+      <input type="radio" name="package" checked>
+      <span class="guest">SEDAN</span>
+      <h3>₱11,500</h3>
+      <span class="per">1 TO 4/person</span>
+      <p>Foreign rate:<br>₱12,000/person</p>
+    </label>
+
+    <label class="rate-card">
+      <input type="radio" name="package">
+      <span class="guest">SUV</span>
+      <h3>₱6,400</h3>
+      <span class="per">4 TO 7/person</span>
+      <p>Foreign rate:<br>₱6,900/person</p>
+    </label>
+
+    <label class="rate-card">
+      <input type="radio" name="package">
+      <span class="guest">VAN</span>
+      <h3>₱4,900</h3>
+      <span class="per">7 TO 12/person</span>
+      <p>Foreign rate:<br>₱5,400/person</p>
+    </label>
+
+    
+ 
+
+  </div>
+
+ 
+
+</section>
+
+
+
 
 
   <!--=============== MORE SPOT ===============-->
