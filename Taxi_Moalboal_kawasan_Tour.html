@@ -301,6 +301,81 @@ section {
   font-weight: bold;
 }
 
+.best-value:has(input:checked) {
+  border-color: #ff8055;
+  background: #fffaf7;
+}
+
+.book-fixed {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: #ff8055;
+  padding: 20px;
+  text-align: center;
+  z-index: 100;
+}
+
+.book-fixed a {
+  color: white;
+  text-decoration: none;
+  font-size: 23px;
+  font-weight: bold;
+  display: block;
+}
+
+.book-fixed:hover {
+  background: #f16e45;
+}
+
+/* Mobile responsive */
+
+@media (max-width: 600px) {
+
+  .rates-section {
+    padding: 20px 12px 100px;
+  }
+
+  .rates-container {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+  }
+
+  .rate-card {
+    min-height: 205px;
+    padding: 15px 4px;
+    border-radius: 13px;
+  }
+
+  .guest {
+    font-size: 13px;
+    margin-bottom: 15px;
+  }
+
+  .rate-card h3 {
+    font-size: 20px;
+  }
+
+  .per {
+    font-size: 13px;
+  }
+
+  .rate-card p {
+    font-size: 12px;
+    margin-top: 15px;
+  }
+
+  .best-label {
+    font-size: 11px;
+    padding: 6px 10px;
+  }
+
+  .book-fixed a {
+    font-size: 20px;
+  }
+}
+
 </style>
 </head>
 
@@ -355,52 +430,51 @@ section {
                      </ul>
                   </li>
 
-           <!--=============== DROPDOWN 2 ===============-->
+             <!--=============== DROPDOWN 2 ===============-->
                   <li class="dropdown__item">
                      <div class="nav__link">
-                        Private Tour<i class="ri-arrow-down-s-line dropdown__arrow"></i>
+                        Private Tour <i class="ri-arrow-down-s-line dropdown__arrow"></i>
                      </div>
 
                      <ul class="dropdown__menu">
                         <li>
-                           <a href="#" class="dropdown__link">
-                              <i></i> Cebu Island Hopping
+                           <a href="Cebu_Taxi_City_Tour.html" class="dropdown__link">
+                              <i></i> City Tour
                            </a>                          
                         </li>
 
-                        
-
-                        <!--=============== DROPDOWN SUBMENU ===============-->
-                        <li class="dropdown__subitem">
-                           <div class="dropdown__link">
-                              <i></i> Cebu Tour <i class="ri-add-line dropdown__add"></i>
-                           </div>
-
-                           <ul class="dropdown__submenu">
-                              <li>
-                                 <a href="Cebu_Taxi_City_Tour.html" class="dropdown__sublink">
-                                    <i class="ri-file-list-line"></i> Cebu City Tour
-                                 </a>
-                              </li>
-                                 <li>
-                                 <a href="#" class="dropdown__sublink">
-                                    <i class="ri-file-list-line"></i> Half day Cebu City Tour
-                                 </a>
-                              </li>
-      
-                              <li>
-                                 <a href="Taxi_Moalboal_kawasan_Tour.html" class="dropdown__sublink">
-                                    <i class="ri-cash-line"></i> Moalboal and Kawasan falls
-                                 </a>
-                              </li>
-      
-                              <li>
-                                 <a href="#" class="dropdown__sublink">
-                                    <i class="ri-refund-2-line"></i> Refunds
-                                 </a>
-                              </li>
-                           </ul>
+                        <li>
+                           <a href="Cebu_Taxi_Half_Day_Tour.html" class="dropdown__link">
+                              <i></i> Half Day Tour
+                           </a>
                         </li>
+
+                          <li>
+                           <a href="Taxi_Moalboal_kawasan_Tour.html" class="dropdown__link">
+                              <i></i> Moalboal Kawasan falls 
+                           </a>
+                        </li>
+                           <li>
+                           <a href="Taxi_Moalboal_kawasan_Tour.html" class="dropdown__link">
+                              <i></i> Moalboal Kawasan falls 
+                           </a>
+                        </li>
+                           <li>
+                           <a href="Taxi_Moalboal_kawasan_Tour.html" class="dropdown__link">
+                              <i></i> Moalboal Kawasan falls 
+                           </a>
+                        </li>
+                           <li>
+                           <a href="Taxi_Moalboal_kawasan_Tour.html" class="dropdown__link">
+                              <i></i> Moalboal Kawasan falls 
+                           </a>
+                        </li>
+                           <li>
+                           <a href="Taxi_Moalboal_kawasan_Tour.html" class="dropdown__link">
+                              <i></i> Moalboal Kawasan falls 
+                           </a>
+                        </li>
+
                      </ul>
                   </li>
                   <!--=============== DROPDOWN 3 ===============-->
