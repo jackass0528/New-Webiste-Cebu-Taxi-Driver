@@ -59,7 +59,24 @@ padding: 1rem;
 .btn-content{
   width: 250px;
   align-self: self-start;
+  
 }
+
+.btn-content button{
+    display: inline-block;
+    background: #00bfa6;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn-content button:hover {
+    background: #008f83;
+}
+
+
 
 .foot{
   background-color: rgba(34, 37, 35, 0.334);
