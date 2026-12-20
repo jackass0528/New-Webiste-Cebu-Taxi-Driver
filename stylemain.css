@@ -96,6 +96,16 @@ padding: 1rem;
  
 }
 
+.btn-content-2 button{
+    display: inline-block;
+    background: #00bfa6;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
 
 /*=============== Section-Content 3   ===============*/
 .section-content-book-3{
@@ -120,6 +130,17 @@ gap: 2.5rem;
   
 }
 
+.stip button{
+    display: inline-block;
+    background: #00bfa6;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
 /*=============== Section-Content 4 ===============*/
 .section-content-book-4{
   background-color: rgba(12, 12, 12, 0.262);
@@ -129,6 +150,16 @@ gap: 2.5rem;
   padding: 1rem;
   margin: 20px;
  
+}
+
+.btn-content-4 button{
+    display: inline-block;
+    background: #00bfa6;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
 }
 
 /*=============== Section-Content 5   ===============*/
