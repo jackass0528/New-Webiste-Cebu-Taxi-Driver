@@ -1,0 +1,222 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WhatsApp Booking Form</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* Booking Button */
+.booking-btn {
+    background: #25D366;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.booking-btn:hover {
+    background: #128C7E;
+}
+
+/* Popup Background */
+.popup {
+    display: none;
+    position: fixed;
+    z-index: 9999;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+}
+
+/* Booking Box */
+.popup-content {
+    background: #fff;
+    width: 100%;
+    max-width: 420px;
+    padding: 25px;
+    border-radius: 12px;
+    position: relative;
+    animation: popup 0.3s ease;
+}
+
+@keyframes popup {
+    from {
+        transform: translateY(-20px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.popup-content h2 {
+    text-align: center;
+    margin-top: 0;
+    color: #222;
+}
+
+.close-btn {
+    position: absolute;
+    right: 15px;
+    top: 10px;
+    font-size: 28px;
+    cursor: pointer;
+    color: #555;
+}
+
+.popup-content input,
+.popup-content select,
+.popup-content textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 12px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.popup-content textarea {
+    height: 80px;
+    resize: vertical;
+}
+
+.submit-btn {
+    width: 100%;
+    background: #25D366;
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.submit-btn:hover {
+    background: #128C7E;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Open Booking Form -->
+<button class="booking-btn" onclick="openBooking()">
+    Book Now
+</button>
+
+<!-- Popup Booking Form -->
+<div class="popup" id="bookingPopup">
+
+    <div class="popup-content">
+
+        <span class="close-btn" onclick="closeBooking()">&times;</span>
+
+        <h2>Book Your Tour</h2>
+
+        <form id="bookingForm">
+
+            <input type="text" id="name"
+                placeholder="Full Name" required>
+
+            <input type="tel" id="phone"
+                placeholder="Contact Number" required>
+
+            <select id="tour" required>
+                <option value="">Select Tour Package</option>
+                <option>Cebu City Tour</option>
+                <option>Oslob Whale Shark Watching</option>
+                <option>Moalboal Sardines Run</option>
+                <option>Kawasan Falls Canyoneering</option>
+                <option>Airport Transfer</option>
+                <option>Van Rental</option>
+            </select>
+
+            <input type="date" id="date" required>
+
+            <input type="number" id="guests"
+                placeholder="Number of Guests"
+                min="1" required>
+
+            <textarea id="message"
+                placeholder="Additional Message"></textarea>
+
+            <button type="submit" class="submit-btn">
+                Submit Booking via WhatsApp
+            </button>
+
+        </form>
+
+    </div>
+</div>
+
+<script>
+
+// Open Popup
+function openBooking() {
+    document.getElementById("bookingPopup").style.display = "flex";
+}
+
+// Close Popup
+function closeBooking() {
+    document.getElementById("bookingPopup").style.display = "none";
+}
+
+// Close when clicking outside
+document.getElementById("bookingPopup").addEventListener("click", function(e) {
+    if (e.target === this) {
+        closeBooking();
+    }
+});
+
+// Submit to WhatsApp
+document.getElementById("bookingForm").addEventListener("submit", function(e) {
+
+    e.preventDefault();
+
+    // CHANGE THIS TO YOUR WHATSAPP NUMBER
+    const whatsappNumber = "639XXXXXXXXX";
+
+    const name = document.getElementById("name").value;
+    const phone = document.getElementById("phone").value;
+    const tour = document.getElementById("tour").value;
+    const date = document.getElementById("date").value;
+    const guests = document.getElementById("guests").value;
+    const message = document.getElementById("message").value;
+
+    const whatsappMessage =
+        "NEW TOUR BOOKING\n\n" +
+        "Name: " + name + "\n" +
+        "Contact: " + phone + "\n" +
+        "Tour Package: " + tour + "\n" +
+        "Tour Date: " + date + "\n" +
+        "Number of Guests: " + guests + "\n" +
+        "Message: " + message;
+
+    const url = "https://wa.me/" + whatsappNumber +
+        "?text=" + encodeURIComponent(whatsappMessage);
+
+    window.open(url, "_blank");
+
+});
+
+</script>
+
+</body>
+</html>
