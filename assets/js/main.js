@@ -88,20 +88,7 @@ document.getElementById("bookingForm").addEventListener("submit", function(e) {
 
 /*============= Chat Box Social media ====================*/
 
-function toggleSocial() {
-
-    const links = document.getElementById("socialLinks");
-
-    links.classList.toggle("active");
-
-}
-
-
-
-function toggleSocial() {
-
-    const links = document.getElementById("socialLinks");
-
-    links.classList.toggle("active");
-
+function openMessenger() {
+    document.getElementById("messengerPopup")
+        .classList.toggle("show");
 }

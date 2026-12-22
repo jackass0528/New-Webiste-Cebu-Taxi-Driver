@@ -387,3 +387,135 @@ padding-top: 1rem;
 .submit-btn:hover {
     background: #128C7E;
 }
+
+
+
+
+/*=============== massanger ===============*/
+
+.floating-messenger {
+    position: fixed;
+    bottom: 25px;
+    left: 20px;
+    z-index: 99999;
+    font-family: Arial, sans-serif;
+}
+
+.messenger-btn {
+    width: 55px;
+    height: 55px;
+    border: none;
+    border-radius: 50%;
+    background: #087cf5;
+    color: white;
+    font-size: 27px;
+    cursor: pointer;
+    box-shadow: 0 3px 15px #0003;
+}
+
+.messenger-popup {
+    display: none;
+    position: absolute;
+    bottom: 70px;
+    left: 0;
+    width: 280px;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 25px #0003;
+}
+
+.messenger-popup.show {
+    display: block;
+    animation: slideUp .3s ease;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.messenger-header {
+    background: #087cf5;
+    color: white;
+    padding: 18px;
+    position: relative;
+}
+
+.messenger-header h3 {
+    margin: 0 0 5px;
+    font-size: 18px;
+}
+
+.messenger-header p {
+    margin: 0;
+    font-size: 12px;
+}
+
+.messenger-header button {
+    position: absolute;
+    right: 12px;
+    top: 10px;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.messenger-content {
+    padding: 15px;
+}
+
+.messenger-content p {
+    background: #f1f1f1;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 13px;
+}
+
+.messenger-content a {
+    display: block;
+    padding: 12px;
+    margin-top: 10px;
+    background: #f7f7f7;
+    border-radius: 8px;
+    text-decoration: none;
+    color: #333;
+    font-size: 14px;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.messenger-content a:hover {
+    background: #e5f1ff;
+    transform: translateX(4px);
+}
+
+.messenger-content a span {
+    display: block;
+    font-size: 11px;
+    color: #888;
+    margin-top: 4px;
+}
+
+.messenger-footer {
+    text-align: center;
+    padding: 12px;
+    font-size: 11px;
+    color: #888;
+    border-top: 1px solid #eee;
+}
+
+@media(max-width: 480px) {
+    .floating-messenger {
+        left: 12px;
+        bottom: 15px;
+    }
+}
