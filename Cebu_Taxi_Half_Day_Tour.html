@@ -889,16 +889,67 @@ section {
 
 </section>
 
+
+<!--=============== Booking Form ===============-->
+
 <section class="booking" id="contact">
-    <h2>Ready for Your Cebu Adventure?</h2>
-    <p>
-        Explore Moalboal and Kawasan Falls with us!
-        Book your private tour and create unforgettable memories.
-    </p>
-    <a href="https://wa.me/639000000000" class="btn">
-        BOOK NOW
-    </a>
+     <h1>Moalboal Kawasan Falls</h1>
+        <p>
+        Discover Cebu's famous tourist attractions
+        with comfortable and affordable taxi services with arport Transfer.
+        </p>
+  <!-- Open Booking Form -->
+<button class="booking-btn" onclick="openBooking()">
+    Book Now
+</button>
+
+<!-- Popup Booking Form -->
+<div class="popup" id="bookingPopup">
+
+    <div class="popup-content">
+
+        <span class="close-btn" onclick="closeBooking()">&times;</span>
+
+        <h2>Book Your Tour</h2>
+
+        <form id="bookingForm">
+
+            <input type="text" id="name"
+                placeholder="Full Name" required>
+
+            <input type="tel" id="phone"
+                placeholder="Contact Number" required>
+
+            <select id="tour" required>
+                <option value="">Select Tour Package</option>
+                <option>Cebu City Tour</option>
+                <option>Oslob Whale Shark Watching</option>
+                <option>Moalboal Sardines Run</option>
+                <option>Kawasan Falls Canyoneering</option>
+                <option>Airport Transfer</option>
+                <option>Van Rental</option>
+            </select>
+
+            <input type="date" id="date" required>
+
+            <input type="number" id="guests"
+                placeholder="Number of Guests"
+                min="1" required>
+
+            <textarea id="message"
+                placeholder="Additional Message"></textarea>
+
+            <button type="submit" class="submit-btn">
+                Submit Booking via WhatsApp
+            </button>
+
+        </form>
+
+    </div>
+</div>
+
 </section>
+
 
 <!--=============== FOOTER ===============-->
 
