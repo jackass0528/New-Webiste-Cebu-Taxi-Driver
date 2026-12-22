@@ -33,3 +33,53 @@ backToTop.addEventListener("click", function () {
         behavior: "smooth"
     });
 });
+
+/*============= Booking Form ====================*/
+
+// Open Popup
+function openBooking() {
+    document.getElementById("bookingPopup").style.display = "flex";
+}
+
+// Close Popup
+function closeBooking() {
+    document.getElementById("bookingPopup").style.display = "none";
+}
+
+// Close when clicking outside
+document.getElementById("bookingPopup").addEventListener("click", function(e) {
+    if (e.target === this) {
+        closeBooking();
+    }
+});
+
+// Submit to WhatsApp
+document.getElementById("bookingForm").addEventListener("submit", function(e) {
+
+    e.preventDefault();
+
+    // CHANGE THIS TO YOUR WHATSAPP NUMBER
+    const whatsappNumber = "639272992639";
+
+    const name = document.getElementById("name").value;
+    const phone = document.getElementById("phone").value;
+    const tour = document.getElementById("tour").value;
+    const date = document.getElementById("date").value;
+    const guests = document.getElementById("guests").value;
+    const message = document.getElementById("message").value;
+
+    const whatsappMessage =
+        "NEW TOUR BOOKING\n\n" +
+        "Name: " + name + "\n" +
+        "Contact: " + phone + "\n" +
+        "Tour Package: " + tour + "\n" +
+        "Tour Date: " + date + "\n" +
+        "Number of Guests: " + guests + "\n" +
+        "Message: " + message;
+
+    const url = "https://wa.me/" + whatsappNumber +
+        "?text=" + encodeURIComponent(whatsappMessage);
+
+    window.open(url, "_blank");
+
+});
