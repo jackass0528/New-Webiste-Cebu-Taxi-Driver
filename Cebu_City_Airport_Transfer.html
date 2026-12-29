@@ -384,6 +384,84 @@ section {
 }
 
 
+/*---------QA list -------------*/
+
+.container_list {
+    max-width: 700px;
+    margin: 30px auto;
+}
+
+h2 {
+    margin-bottom: 25px;
+    color: #222;
+}
+
+/* FAQ Box */
+.faq-item {
+    background: white;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+/* Question */
+.faq-question {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px;
+    cursor: pointer;
+    font-size: 19px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.faq-question:hover {
+    background: #eeeeee;
+}
+
+/* Arrow */
+.arrow {
+    font-size: 22px;
+    transition: 0.3s;
+}
+
+/* Answer */
+.faq-answer {
+    max-height: 0;
+    overflow: hidden;
+    padding: 0 22px;
+    background: #fafafa;
+    transition: max-height 0.4s ease,
+                padding 0.4s ease;
+    line-height: 1.7;
+}
+
+.faq-item.active .faq-answer {
+    max-height: 300px;
+    padding: 20px 22px;
+}
+
+.faq-item.active .arrow {
+    transform: rotate(180deg);
+}
+
+.faq-item.active .faq-question {
+    background: #dedee0;
+}
+
+/* Mobile */
+@media(max-width: 480px) {
+    .faq-question {
+        font-size: 17px;
+        padding: 20px 15px;
+    }
+
+    .faq-answer {
+        font-size: 15px;
+    }
+}
 
 
 </style>
@@ -602,7 +680,7 @@ section {
 </section>
 
 <section id="activities">
-    <h2 class="section-title">Cebu Taxi Half Day Tour</h2>
+    <h2 class="section-title">Cebu City Airport Transfer</h2>
     <p class="subtitle">
         Experience the beauty, culture and history of Cebu.
     </p>
@@ -610,44 +688,12 @@ section {
     <div class="cards">
 
 
-             <div class="card">
-            <img src="images/Cebu Taoist Temple Panorama.png"
-            alt="Toist Temple">
-            <div class="card-content">
-                <h3>Taois Temple</h3>
-                <p>
-                A vibrant travel-style image featuring traditional Chinese architecture, colorful dragon decorations, red lanterns, green-tiled roofs, and a beautiful hillside view.
-                </p>
-            </div>
-        </div>
-
-             <div class="card">
-            <img src="images/Cebu Heritage House in Bloom.png"
-            alt="Ancestral House ">
-            <div class="card-content">
-                <h3>Yap-San Diego Ancestral House </h3>
-                <p>
-                The Yap-San Diego Ancestral House is one of the oldest surviving residential structures in the Philippines and among the oldest Chinese houses built outside of China. 
-                </p>
-            </div>
-        </div>
-
-             <div class="card">
-            <img src="images/Cebu Heritage Monument Under Blue Skies.png"
-            alt="Heritage Monument Park">
-            <div class="card-content">
-                <h3>Heritage Monument Park</h3>
-                <p>
-             The Heritage of Cebu Monument (located in Parian Park) is a massive, 360-degree sculptural tableau in downtown Cebu City that condenses 500 years of Cebuano history into concrete, bronze, brass, and steel.
-                </p>
-            </div>
-        </div>
 
         <div class="card">
             <img src="images/Sto. Niño Church and Statue in Cebu.png"
             alt="Sto. Niño Church">
             <div class="card-content">
-                <h3>Sto. Niño Church </h3>
+                <h3>Cebu City</h3>
                 <p>
                Minor Basilica of the Holy Child of Cebu (Basilica Minore Del Sto. Niño de Cebu) is the oldest Catholic church in the Philippines and houses the historic Santo Niño image, whereas Sto. Niño Parish is a separate local parish church and Cebu Metropolitan Cathedral serves as a nearby cathedral seat.
                 </p>
@@ -658,7 +704,7 @@ section {
             <img src="images/Magellan’s-Cross.png"
             alt="Magellan’s Cross">
             <div class="card-content">
-                <h3>Magellan’s Cross</h3>
+                <h3>Mandaue City</h3>
                 <p>
              A high-quality travel image featuring the historic cross pavilion, traditional red-tiled roof, stone architecture, beautiful ceiling murals, and iconic wooden cross.
                 </p>
@@ -669,7 +715,7 @@ section {
             <img src="images/Inday Mary’s Dried Seafood Market.png"
             alt="Taboan Public Market">
             <div class="card-content">
-                <h3>Taboan Public Market</h3>
+                <h3>Talisay City</h3>
                 <p>
             Taboan Public Market is Cebu City's premier hub for dried seafood (buwad) and local pasalubong, offering authentic delicacies at prices significantly lower than mall and airport souvenir shops.
                 </p>
@@ -679,34 +725,58 @@ section {
     </div>
 </section>
 
- <!--=============== TOUR HIGHLIGHTS ===============-->
+ <!--=============== List QA ===============-->
 
-<section class="highlights">
-    <h2 class="section-title">Tour Highlights</h2>
-    <p class="subtitle">Make unforgettable memories in Southern Cebu.</p>
+<div class="container_list">
 
-    <div class="highlight-grid">
-        <div class="highlight">
-            <h3>🌹 Flower Garden</h3>
-            <p>Explore the underwater sardine spectacle.</p>
-        </div>
+<h2>Frequently Asked Questions</h2>
 
-        <div class="highlight">
-            <h3>🌞 sunset</h3>
-            <p>Discover beautiful tropical sea life.</p>
-        </div>
-
-        <div class="highlight">
-            <h3>📜Historical </h3>
-            <p>Enjoy refreshing turquoise waters.</p>
-        </div>
-
-        <div class="highlight">
-            <h3>🍜food </h3>
-            <p>Experience thrilling canyoneering.</p>
-        </div>
+<div class="faq-item">
+    <div class="faq-question">
+        What is HTML?
+        <span class="arrow">⌄</span>
     </div>
-</section>
+    <div class="faq-answer">
+        HTML stands for HyperText Markup Language.
+        It is used to create the structure of websites.
+    </div>
+</div>
+
+<div class="faq-item">
+    <div class="faq-question">
+        What is CSS?
+        <span class="arrow">⌄</span>
+    </div>
+    <div class="faq-answer">
+        CSS stands for Cascading Style Sheets.
+        It is used to design and style web pages.
+    </div>
+</div>
+
+<div class="faq-item">
+    <div class="faq-question">
+        What is JavaScript?
+        <span class="arrow">⌄</span>
+    </div>
+    <div class="faq-answer">
+        JavaScript is a programming language
+        used to make websites interactive.
+    </div>
+</div>
+
+<div class="faq-item">
+    <div class="faq-question">
+        What is Bootstrap?
+        <span class="arrow">⌄</span>
+    </div>
+    <div class="faq-answer">
+        Bootstrap is a CSS framework used to
+        build responsive websites quickly.
+    </div>
+</div>
+
+</div>
+
 
 
  <!--=============== SAMPLE TOUR ITINERARY ===============-->
@@ -1107,6 +1177,31 @@ section {
 
    <!--=============== MAIN JS ===============-->
       <script src="assets/js/main.js"></script>
+
+
+ <!--=============== QA LIST ===============-->
+      <script>
+const faqItems = document.querySelectorAll(".faq-item");
+
+faqItems.forEach(item => {
+
+    item.querySelector(".faq-question")
+        .addEventListener("click", () => {
+
+            // Close other dropdowns
+            faqItems.forEach(faq => {
+                if (faq !== item) {
+                    faq.classList.remove("active");
+                }
+            });
+
+            // Toggle current dropdown
+            item.classList.toggle("active");
+
+        });
+
+});
+</script>
 
 
 </body>
