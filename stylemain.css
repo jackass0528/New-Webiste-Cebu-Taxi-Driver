@@ -23,6 +23,9 @@
  
 }
 
+#Email_font{
+    font-size: 10px;
+}
 
 .container-content-1{
   display: grid;
