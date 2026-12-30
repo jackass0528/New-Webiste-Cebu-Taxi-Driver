@@ -485,20 +485,31 @@
 <!--=============== Cookies ===============-->
 
 
-<div class="cookie-consent" id="cookieConsent">
-    <h3>🍪 Cookie Consent</h3>
+<!-- Cookie Consent Popup -->
+<div id="cookie-popup" class="cookie-popup">
+    <div class="cookie-icon">🍪</div>
+
+    <h3>We Use Cookies</h3>
 
     <p>
-        We use cookies to improve your browsing experience.
-        By clicking Accept All, you agree to our use of optional cookies.
-        <a href="privacy-policy.html">Privacy Policy</a>
+        We use cookies to improve your browsing experience,
+        analyze website traffic, and personalize content.
+        By clicking "Accept All", you agree to our use of cookies.
     </p>
 
-    <div class="cookie-btns">
-        <button onclick="acceptCookies()">Accept All</button>
-        <button onclick="rejectCookies()">Reject All</button>
+    <div class="cookie-buttons">
+        <button onclick="acceptCookies()" class="accept-btn">
+            Accept All
+        </button>
+
+        <button onclick="rejectCookies()" class="reject-btn">
+            Reject
+        </button>
     </div>
+
+    <a href="privacy-policy.html">Privacy Policy</a>
 </div>
+
  <!--=============== Back to Top ===============-->
  <button id="backToTop" title="Back to Top">
     ↑
