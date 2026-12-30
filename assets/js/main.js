@@ -92,3 +92,67 @@ function openMessenger() {
     document.getElementById("messengerPopup")
         .classList.toggle("show");
 }
+
+
+
+// Check saved cookie consent
+window.onload = function() {
+
+    if (!localStorage.getItem("cookieConsent")) {
+        document.getElementById("cookieBox").style.display = "block";
+    }
+
+};
+
+// Accept All Cookies
+function acceptCookies() {
+
+    localStorage.setItem("cookieConsent", JSON.stringify({
+        essential: true,
+        analytics: true,
+        marketing: true
+    }));
+
+    closeCookieBox();
+}
+
+// Reject Optional Cookies
+function rejectCookies() {
+
+    localStorage.setItem("cookieConsent", JSON.stringify({
+        essential: true,
+        analytics: false,
+        marketing: false
+    }));
+
+    closeCookieBox();
+}
+
+// Show Customize Settings
+function showSettings() {
+
+    document.getElementById("cookieSettings").style.display = "block";
+
+}
+
+// Save Custom Preferences
+function saveSettings() {
+
+    let analytics = document.getElementById("analyticsCookie").checked;
+    let marketing = document.getElementById("marketingCookie").checked;
+
+    localStorage.setItem("cookieConsent", JSON.stringify({
+        essential: true,
+        analytics: analytics,
+        marketing: marketing
+    }));
+
+    closeCookieBox();
+}
+
+// Close Popup
+function closeCookieBox() {
+
+    document.getElementById("cookieBox").style.display = "none";
+
+}

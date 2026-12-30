@@ -378,6 +378,85 @@ a {
 }
 
 
+/*============== Cookie Popup ===============*/
+.cookie-box {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    width: 350px;
+    max-width: calc(100% - 40px);
+    background: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 30px rgba(0,0,0,0.18);
+    z-index: 9999;
+    display: none;
+}
+
+.cookie-box h3 {
+    font-size: 21px;
+    margin-bottom: 12px;
+    color: #222;
+}
+
+.cookie-box p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #666;
+    margin-bottom: 18px;
+}
+
+.cookie-buttons {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.cookie-buttons button {
+    padding: 11px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.accept-btn {
+    background: #007bff;
+    color: white;
+}
+
+.reject-btn {
+    background: #eee;
+    color: #333;
+}
+
+.custom-btn {
+    background: #222;
+    color: white;
+}
+
+.cookie-buttons button:hover {
+    opacity: 0.8;
+}
+
+/* Customize Settings */
+.cookie-settings {
+    margin-top: 15px;
+    padding-top: 15px;
+    border-top: 1px solid #ddd;
+    display: none;
+}
+
+.cookie-settings label {
+    display: block;
+    margin-bottom: 12px;
+    font-size: 14px;
+}
+
+.cookie-settings input {
+    margin-right: 7px;
+
+
 
 
 
