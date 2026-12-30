@@ -12,6 +12,8 @@
       <link rel="stylesheet" href="stylemain.css">
 
       <title>Cebu Taxi Driver</title>
+
+      
    </head>
    <body>
       <!--=============== HEADER ===============-->
@@ -483,59 +485,20 @@
 <!--=============== Cookies ===============-->
 
 
-<!-- Cookie Popup -->
-<div class="cookie-box" id="cookieBox">
-
-    <h3>🍪 We Use Cookies</h3>
+<div class="cookie-consent" id="cookieConsent">
+    <h3>🍪 Cookie Consent</h3>
 
     <p>
-        This website uses cookies to improve your browsing
-        experience, analyze website traffic, and provide
-        better services. You can accept or reject optional
-        cookies.
+        We use cookies to improve your browsing experience.
+        By clicking Accept All, you agree to our use of optional cookies.
+        <a href="privacy-policy.html">Privacy Policy</a>
     </p>
 
-    <div class="cookie-buttons">
-
-        <button class="accept-btn" onclick="acceptCookies()">
-            Accept All
-        </button>
-
-        <button class="reject-btn" onclick="rejectCookies()">
-            Reject All
-        </button>
-
-        <button class="custom-btn" onclick="showSettings()">
-            Customize
-        </button>
-
+    <div class="cookie-btns">
+        <button onclick="acceptCookies()">Accept All</button>
+        <button onclick="rejectCookies()">Reject All</button>
     </div>
-
-    <div class="cookie-settings" id="cookieSettings">
-
-        <label>
-            <input type="checkbox" checked disabled>
-            Essential Cookies (Always Active)
-        </label>
-
-        <label>
-            <input type="checkbox" id="analyticsCookie">
-            Analytics Cookies
-        </label>
-
-        <label>
-            <input type="checkbox" id="marketingCookie">
-            Marketing Cookies
-        </label>
-
-        <button class="accept-btn" onclick="saveSettings()">
-            Save Preferences
-        </button>
-
-    </div>
-
 </div>
-
  <!--=============== Back to Top ===============-->
  <button id="backToTop" title="Back to Top">
     ↑

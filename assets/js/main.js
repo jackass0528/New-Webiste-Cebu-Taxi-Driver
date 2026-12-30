@@ -88,75 +88,20 @@ document.getElementById("bookingForm").addEventListener("submit", function(e) {
 
 /*============= Chat Box Social media ====================*/
 
-function openMessenger() {
-    document.getElementById("messengerPopup")
-        .classList.toggle("show");
-}
+const consentBox = document.getElementById("cookieConsent");
 
-
-
-// Check saved cookie consent
-window.onload = function() {
-
+window.addEventListener("DOMContentLoaded", function() {
     if (!localStorage.getItem("cookieConsent")) {
-        document.getElementById("cookieBox").style.display = "block";
+        consentBox.style.display = "block";
     }
+});
 
-};
-
-// Accept All Cookies
 function acceptCookies() {
-
-    localStorage.setItem("cookieConsent", JSON.stringify({
-        essential: true,
-        analytics: true,
-        marketing: true
-    }));
-
-    closeCookieBox();
+    localStorage.setItem("cookieConsent", "accepted");
+    consentBox.style.display = "none";
 }
 
-// Reject Optional Cookies
 function rejectCookies() {
-
-    localStorage.setItem("cookieConsent", JSON.stringify({
-        essential: true,
-        analytics: false,
-        marketing: false
-    }));
-
-    closeCookieBox();
+    localStorage.setItem("cookieConsent", "rejected");
+    consentBox.style.display = "none";
 }
-
-// Show Customize Settings
-function showSettings() {
-
-    document.getElementById("cookieSettings").style.display = "block";
-
-}
-
-// Save Custom Preferences
-function saveSettings() {
-
-    let analytics = document.getElementById("analyticsCookie").checked;
-    let marketing = document.getElementById("marketingCookie").checked;
-
-    localStorage.setItem("cookieConsent", JSON.stringify({
-        essential: true,
-        analytics: analytics,
-        marketing: marketing
-    }));
-
-    closeCookieBox();
-}
-
-// Close Popup
-function closeCookieBox() {
-
-    document.getElementById("cookieBox").style.display = "none";
-
-}
-
-// Set a cookie that expires in 30 days across the whole site
-const maxAgeSeconds = 60 * 60 * 24 * 30;
-document.cookie = `theme=dark; Max-Age=${maxAgeSeconds}; path=/; SameSite=Lax; Secure`;
