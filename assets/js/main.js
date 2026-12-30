@@ -112,23 +112,31 @@ function rejectCookies() {
 /*============= Cookies ====================*/
 
 
-const cookiePopup = document.getElementById("cookie-popup");
+// SHOW POPUP
+document.addEventListener("DOMContentLoaded", function() {
 
-// Check if visitor already selected cookies
-window.addEventListener("load", function() {
-    if (!localStorage.getItem("cookieConsent")) {
-        cookiePopup.style.display = "block";
+    let consent = localStorage.getItem("cookieConsent");
+
+    if (!consent) {
+        document.getElementById("cookiePopup").style.display = "block";
     }
+
 });
 
-// Accept cookies
+// ACCEPT COOKIES
 function acceptCookies() {
+
     localStorage.setItem("cookieConsent", "accepted");
-    cookiePopup.style.display = "none";
+
+    document.getElementById("cookiePopup").style.display = "none";
+
 }
 
-// Reject optional cookies
+// REJECT OPTIONAL COOKIES
 function rejectCookies() {
+
     localStorage.setItem("cookieConsent", "rejected");
-    cookiePopup.style.display = "none";
+
+    document.getElementById("cookiePopup").style.display = "none";
+
 }
