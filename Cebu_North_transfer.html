@@ -467,6 +467,82 @@ h2 {
     }
 }
 
+/* Price list */
+.price-section {
+  padding: 40px 15px;
+  background: #f5f7fa;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+.price-section h2 {
+  font-size: 30px;
+  color: #222;
+  margin-bottom: 10px;
+}
+
+.price-section p {
+  color: #777;
+  margin-bottom: 25px;
+}
+
+.table-container {
+  width: 100%;
+  overflow-x: auto;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0,0,0,.08);
+}
+
+.price-table {
+  width: 100%;
+  min-width: 850px;
+  border-collapse: collapse;
+}
+
+.price-table th {
+  background: #087f75;
+  color: white;
+  padding: 16px 12px;
+  font-size: 14px;
+}
+
+.price-table td {
+  padding: 15px 12px;
+  border-bottom: 1px solid #eee;
+  color: #444;
+  font-size: 14px;
+}
+
+.price-table tbody tr:nth-child(even) {
+  background: #f0f8f7;
+}
+
+.price-table tbody tr:hover {
+  background: #d5f2ed;
+}
+
+.price-table td:nth-child(n+3) {
+  color: #087f75;
+  font-weight: bold;
+}
+
+/* Responsive Design */
+@media(max-width: 768px) {
+  .price-section {
+    padding: 25px 10px;
+  }
+
+  .price-section h2 {
+    font-size: 24px;
+  }
+
+  .price-table th,
+  .price-table td {
+    padding: 12px 10px;
+    font-size: 12px;
+  }
+}
 
 </style>
 
@@ -755,6 +831,119 @@ h2 {
     </div>
 </section>
 
+<!--=============== Price List===============-->
+
+<section class="price-section">
+  <h2>Van Rental Price List</h2>
+  <p>Affordable Cebu Transportation Rates</p>
+
+  <div class="table-container">
+    <table class="price-table">
+      <thead>
+        <tr>
+          <th>No.</th>
+          <th>Destination</th>
+          <th>4 Seater</th>
+          <th>7 Seater</th>
+          <th>10 Seater</th>
+         
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr>
+          <td>01</td>
+          <td>Cebu City</td>
+          <td>₱2,000</td>
+          <td>₱2,500</td>
+          <td>₱3,000</td>
+        
+        </tr>
+
+        <tr>
+          <td>02</td>
+          <td>Oslob</td>
+          <td>₱4,000</td>
+          <td>₱4,500</td>
+          <td>₱5,000</td>
+        
+        </tr>
+
+        <tr>
+          <td>03</td>
+          <td>Moalboal</td>
+          <td>₱4,000</td>
+          <td>₱4,500</td>
+          <td>₱5,000</td>
+      
+        </tr>
+
+        <tr>
+          <td>04</td>
+          <td>Badian</td>
+          <td>₱4,500</td>
+          <td>₱5,000</td>
+          <td>₱5,500</td>
+          
+        </tr>
+
+        <tr>
+          <td>05</td>
+          <td>Bantayan</td>
+          <td>₱6,000</td>
+          <td>₱6,500</td>
+          <td>₱7,000</td>
+      
+        </tr>
+
+        <tr>
+          <td>06</td>
+          <td>Airport</td>
+          <td>₱800</td>
+          <td>₱1,000</td>
+          <td>₱1,200</td>
+         
+        </tr>
+
+        <tr>
+          <td>07</td>
+          <td>Mactan</td>
+          <td>₱1,000</td>
+          <td>₱1,200</td>
+          <td>₱1,500</td>
+       
+        </tr>
+
+        <tr>
+          <td>08</td>
+          <td>Kawasan</td>
+          <td>₱4,500</td>
+          <td>₱5,000</td>
+          <td>₱5,500</td>
+     
+        </tr>
+           <tr>
+          <td>09</td>
+          <td>Kawasan</td>
+          <td>₱4,500</td>
+          <td>₱5,000</td>
+          <td>₱5,500</td>
+          
+        </tr>
+           <tr>
+          <td>10</td>
+          <td>Kawasan</td>
+          <td>₱4,500</td>
+          <td>₱5,000</td>
+          <td>₱5,500</td>
+          
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+
  <!--=============== List QA ===============-->
 
 <div class="container_list">
@@ -806,93 +995,6 @@ h2 {
 </div>
 
 </div>
-
-
-
- <!--=============== SAMPLE TOUR ITINERARY ===============-->
-
-<section id="itinerary">
-    <h2 class="section-title">Sample Tour Itinerary</h2>
-    <p class="subtitle">
-        A sample full-day Southern Cebu adventure.
-        Actual schedules depend on travel conditions and activity availability.
-    </p>
-
-    <div class="itinerary">
-
-        <div class="day">
-            <h3>Early Morning – Hotel Pick-up</h3>
-            <p>Meet your driver and begin your journey to Moalboal.</p>
-        </div>
-
-        <div class="day">
-            <h3>Morning – Moalboal Sardines Run</h3>
-            <p>Enjoy snorkeling and witness the spectacular sardine shoal.</p>
-        </div>
-
-        <div class="day">
-            <h3>Late Morning – Travel to Badian</h3>
-            <p>Proceed to the Kawasan Falls canyoneering jump-off area.</p>
-        </div>
-
-        <div class="day">
-            <h3>Afternoon – Kawasan Canyoneering</h3>
-            <p>Experience the guided river adventure, natural pools,
-            waterfalls, and optional jumps where permitted.</p>
-        </div>
-
-        <div class="day">
-            <h3>Late Afternoon – Return to Cebu City</h3>
-            <p>Relax during your return transfer after an unforgettable adventure.</p>
-        </div>
-
-    </div>
-</section>
-
- <!--=============== PRICE TAG===============-->
-
-
-<section class="rates-section">
-
-  <h2>Rates</h2>
-
-  <div class="rates-container">
-
-    <label class="rate-card selected">
-      <input type="radio" name="package" checked>
-      <span class="guest">SEDAN</span>
-      <h3>₱11,500</h3>
-      <span class="per">1 TO 4/person</span>
-      <p>Foreign rate:<br>₱12,000/person</p>
-    </label>
-
-    <label class="rate-card">
-      <input type="radio" name="package">
-      <span class="guest">SUV</span>
-      <h3>₱6,400</h3>
-      <span class="per">4 TO 7/person</span>
-      <p>Foreign rate:<br>₱6,900/person</p>
-    </label>
-
-    <label class="rate-card">
-      <input type="radio" name="package">
-      <span class="guest">VAN</span>
-      <h3>₱4,900</h3>
-      <span class="per">7 TO 12/person</span>
-      <p>Foreign rate:<br>₱5,400/person</p>
-    </label>
-
-    
- 
-
-  </div>
-
- 
-
-</section>
-
-
-
 
 
   <!--=============== MORE SPOT ===============-->
