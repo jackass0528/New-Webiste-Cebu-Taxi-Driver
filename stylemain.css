@@ -110,6 +110,10 @@ align-items: center;
 
 }
 
+.btn-content-2{
+    margin-top: 20px;
+}
+
 .btn-content-2 button{
     display: inline-block;
     background: #00bfa6;
