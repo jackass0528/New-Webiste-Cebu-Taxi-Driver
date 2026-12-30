@@ -156,3 +156,7 @@ function closeCookieBox() {
     document.getElementById("cookieBox").style.display = "none";
 
 }
+
+// Set a cookie that expires in 30 days across the whole site
+const maxAgeSeconds = 60 * 60 * 24 * 30;
+document.cookie = `theme=dark; Max-Age=${maxAgeSeconds}; path=/; SameSite=Lax; Secure`;
